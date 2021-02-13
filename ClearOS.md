@@ -1,4 +1,4 @@
-h1. Setting DNF 
+# Setting up DNF 
 
 Installing Brave Browser 
 https://www.nayab.xyz/linux-tools/brave-for-clear-linux.html
