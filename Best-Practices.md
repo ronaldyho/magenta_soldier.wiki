@@ -39,7 +39,7 @@ Use payment platforms (like PayPal) instead of credit card information. It is ea
 
 ## Network Layer 
 
-Secure your Wi-Fi. 
+### Secure your Wi-Fi 
 Easier said than done, but here is a site which lists all the things that you can do:
 https://heimdalsecurity.com/blog/home-wireless-network-security/
 
@@ -47,7 +47,12 @@ That said, the sections you need to ignore are as follows:
 	- "Hiding your Wi-Fi" network - this is not a good security practice anymore
 	- "Install a VPN solution" - most VPN solutions are not what you think they are. I am referring to 99% of the VPN you can find on Play Store/App Store. So ignore this until you have enough knowledge on this topic. 
 	
+### Scan your network for Vulnerabilities 
 
+Do it like a hacker
+https://owasp.org/www-community/Vulnerability_Scanning_Tools
+
+Details ... Pending ...
 
 ## Software Layer 
 
@@ -76,5 +81,9 @@ Disable services in your Windows / Linux / Mac OS, so that the attack surface is
 Details … pending … 
 
 
+# Bonus: Actually hack your own network (a.k.a PEN TESTING)
 
+https://nmap.org/
+https://www.zaproxy.org/
 
+Details ... pending ... 
