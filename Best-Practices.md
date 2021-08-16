@@ -57,6 +57,14 @@ Download only secure software.
 Do not use Remote Desktop solutions on systems that should be secure.
 
 
+### Honeypots 
+A honeypot in Cybersecurity, refers to "setting a trap for hackers to pick up on". Basically, you put a virtual drive or file for the hacker to steal, and when he/she does do so, you will be notified. One can extend this to trap the hacker and log all his activities. Sometimes honeypots can be active viruses or trojans too, although the ethics of this is... questionable. Remember, I do not teach you how to revenge-hack.
+
+Example:
+Canary Tools - https://canary.tools/
+Honeypots - https://github.com/paralax/awesome-honeypots
+
+
 ## OS Layer 
 
 ### Anti-Virus 
