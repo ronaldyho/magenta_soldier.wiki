@@ -12,7 +12,7 @@ The simplest way to keep your accounts safe is this:
 Over time, a lot of PID (Personal IDentifiers) are leaked. Sites like [HaveIbeenPwned](https://haveibeenpwned.com/) helps people to search through data dumps for compromised emails, passwords, usernames. At any point of time, one should always *assume that your user ID and passwords* are already *compromised* - hence it setting unique passwords and 2FA will protect your user accounts.
 
 With regards to unique passwords, the best tool one can use for this is to get a Password Manager. 
-There are various password managers available, but I personally recommend "ENPASS" because I can choose to save my backups without cloud.
+There are various password managers available, but I personally recommend "ENPASS" because I can choose to save my backups without cloud. Also recommended ... "BITWARDEN" (https://bitwarden.com/twit). 
 
 
 ## Layer 2 - Software 
@@ -80,6 +80,12 @@ Disable services in your Windows / Linux / Mac OS, so that the attack surface is
 
 Details … pending … 
 
+
+## Human Layer
+
+Keep yourself updated on the latest tech news 
+* Security Now Podcast - https://www.grc.com/securitynow.htm
+* One stop cybersecurity news - https://thehackernews.com/
 
 # Bonus: Actually hack your own network (a.k.a PEN TESTING)
 
