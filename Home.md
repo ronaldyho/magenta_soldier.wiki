@@ -8,6 +8,7 @@ https://hackernoon.com/intro-to-pandas-1-an-absolute-beginners-guide-to-machine-
 # NIST 
 
 **AI RMF Knowledge Base**
-AI Risk Management Framework, https://airc.nist.gov/AI_RMF_Knowledge_Base/Playbook
-Explainer Video, https://www.nist.gov/video/introduction-nist-ai-risk-management-framework-ai-rmf-10-explainer-video 
+AI Risk Management Framework, https://airc.nist.gov/AI_RMF_Knowledge_Base/Playbook     
+Explainer Video, https://www.nist.gov/video/introduction-nist-ai-risk-management-framework-ai-rmf-10-explainer-video     
+
 
