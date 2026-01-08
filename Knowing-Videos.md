@@ -15,7 +15,7 @@ Explanation of the Options:
 
 *	`-vf "scale=1280:720"` → Resizes the video to 1280x720 resolution. You can change these values (e.g., 640:360 for even lower resolution).
 
-*	`-c:v libx264` → Uses the H.264 codec for video compression.
+*	`-c:v libx264` → Uses the H.264 codec for video compression. Other option is `libx265` which uses use HEVC (H.265) codec.
 
 *	`-crf 23` → Controls the quality. Lower CRF = better quality, larger file; Higher CRF = more compression, smaller file (good range: 18-28).
 
