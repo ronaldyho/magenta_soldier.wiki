@@ -1,6 +1,12 @@
 #### FFMPEG 
 Reduce the resolution of a file     
-`ffmpeg -i iOS-caller.mp4 -vf "scale=800:450" -c:v libx264 -crf 23 -preset medium -c:a copy output.mp4`
+
+1920:1080
+`ffmpeg -i Waterfall1.mp4 -an -vf "scale=1920:1080" -c:v libx264 -crf 28 -preset medium waterfall-out.mp4`
+
+640:360
+`ffmpeg -i Waterfall1.mp4 -an -vf "scale=640:360" -c:v libx264 -crf 28 -preset medium waterfall-out.mp4`
+
 
 #### FFprobe 
 
