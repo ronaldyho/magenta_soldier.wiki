@@ -1,14 +1,40 @@
-#### FFMPEG 
-Reduce the resolution of a file     
+# FFMPEG 
+
+
+
+### Reduce the resolution of a file   
 
 1920:1080     
-`ffmpeg -i Waterfall1.mp4 -an -vf "scale=1920:1080" -c:v libx264 -crf 28 -preset medium waterfall-out.mp4`
-
-640:360     
-`ffmpeg -i Waterfall1.mp4 -an -vf "scale=640:360" -c:v libx264 -crf 28 -preset medium waterfall-out.mp4`
+1280:720    
+`ffmpeg -i input.mp4 -vf "scale=1280:720" -c:v libx264 -crf 23 -preset medium -c:a copy output.mp4`
 
 
-#### FFprobe 
+Explanation of the Options:
+
+*	`-i input.mp4` → Specifies the input video file.
+
+*	`-vf "scale=1280:720"` → Resizes the video to 1280x720 resolution. You can change these values (e.g., 640:360 for even lower resolution).
+
+*	`-c:v libx264` → Uses the H.264 codec for video compression.
+
+*	`-crf 23` → Controls the quality. Lower CRF = better quality, larger file; Higher CRF = more compression, smaller file (good range: 18-28).
+
+*	`-preset medium` → Balances speed and compression efficiency. Other options: ultrafast, fast, slow, veryslow.
+
+*	`-c:a copy` → Keeps the original audio without re-encoding it (no loss in audio quality).
+
+*	`output.mp4` → The final compressed video file.
+
+
+Some extras 
+
+*	`-an` → Tells FFmpeg to remove (or ignore) the audio stream.
+
+*	`-c:v copy` → Copies the video stream without re-encoding it, which preserves the original video quality and makes the process faster.
+
+
+
+# FFprobe 
 
 FFmpeg comes with a tool called `ffprobe` which is very useful in extracting metadata from media files 
 ```
