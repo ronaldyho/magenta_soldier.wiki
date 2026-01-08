@@ -36,16 +36,14 @@ Some extras
 
 
 
-### Trimming the Video 
+### Reducing the bitrate  
+I have much success with this one. Its easy to control the output size and less complications will result from it.
 
-`ffmpeg -i input.mp4 -ss 00:00:00 -to 00:01:00 -c copy output.mp4`
+`ffmpeg -i input.mp4 -b:v 1000k -b:a 128k output.mp4`
 
-*	-ss 00:00:00 specifies the start time (from the beginning).
+*	-b:v 1000k sets the video bitrate to 1000 kbps.
 
-*	-to 00:01:00 specifies the end time (1 minute in this example).
-
-*	-c copy copies the video and audio streams without re-encoding, making this operation very fast.
-
+*	-b:a 128k sets the audio bitrate to 128 kbps.
 
 
 
