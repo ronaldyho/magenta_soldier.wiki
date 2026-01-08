@@ -41,9 +41,9 @@ I have much success with this one. Its easy to control the output size and less 
 
 `ffmpeg -i input.mp4 -b:v 1000k -b:a 128k output.mp4`
 
-*	-b:v 1000k sets the video bitrate to 1000 kbps.
+*	`-b:v 1000k`  →  sets the video bitrate to 1000 kbps.
 
-*	-b:a 128k sets the audio bitrate to 128 kbps.
+*	`-b:a 128k`  →  sets the audio bitrate to 128 kbps.
 
 
 
