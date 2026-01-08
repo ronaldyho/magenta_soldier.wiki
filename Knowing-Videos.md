@@ -17,6 +17,8 @@ Explanation of the Options:
 
 *	`-c:v libx264` → Uses the H.264 codec for video compression. Other option is `libx265` which uses use HEVC (H.265) codec.
 
+    * H.265 has a better compression, so might want to explore this option.
+
 *	`-crf 23` → Controls the quality. Lower CRF = better quality, larger file; Higher CRF = more compression, smaller file (good range: 18-28).
 
 *	`-preset medium` → Balances speed and compression efficiency. Other options: ultrafast, fast, slow, veryslow.
