@@ -51,5 +51,9 @@ I have much success with this one. Its easy to control the output size and less 
 
 FFmpeg comes with a tool called `ffprobe` which is very useful in extracting metadata from media files 
 ```
+# General use
+ffprobe -hide_banner -i $x
+
+# Retrieve the resolution 
 ffprobe -v error -select_streams v:0 -show_entries stream=width,height -of csv=s=x:p=0 input.mp4
 ```
